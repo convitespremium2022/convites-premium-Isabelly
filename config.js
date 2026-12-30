@@ -103,7 +103,7 @@ window.CONFIG = {
   contagem: {
     dataEvento: "2026-10-03T16:00:00",
     textoFinal: "A festa começou!",
-    cornumero: "5588994897535",
+    corNumero: "#fff",
     corLegenda: "#ffffff",
     posicao: {
       left: 8,
